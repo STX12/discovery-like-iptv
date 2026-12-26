@@ -225,6 +225,7 @@ def verify_stream(url: str, opts: list[str] | None = None) -> tuple[bool, str]:
                 result = (False, f"segment http={scode}")
                 break
             if len(sdata) < 188:
+                retryable = True
                 result = (False, f"segment too short ({len(sdata)}B)")
                 break
             head = sdata[:256].lower()
@@ -234,6 +235,7 @@ def verify_stream(url: str, opts: list[str] | None = None) -> tuple[bool, str]:
             if sdata[:1] == b"\x47" or len(sdata) >= 1024:
                 result = (True, f"ok ({len(sdata)}B segment)")
             else:
+                retryable = True
                 result = (False, f"segment invalid ({len(sdata)}B)")
             break
 

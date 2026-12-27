@@ -23,6 +23,56 @@ ROOT = pathlib.Path(__file__).resolve().parent
 CATALOG_PATH = ROOT / "channels.json"
 OUT_PATH = ROOT / "Poznavatelnye-Discovery.m3u"
 PUBLIC_DIR = ROOT / "public"
+BAD_URL_PARTS = (
+    "/blocked", "blocked.m3u8", "rtk_block",
+    "ott.watch", "stream.mcquack.net", "fs.uplink.kz", "dtv.vol.net.ua",
+    "shift03.isp.bg", "188.113.190.15", "31.148.48.15", "212.70.131.37",
+    "213.91.179.28", "185.46.16.239", "31.210.208.171", "195.64.140.147",
+    "46.53.200.153", "92.114.85.87", "cdn.rostelekom-tv.xyz",
+)
+
+PORTAL_BASE = "http://me.mdmfista.com"
+PORTAL_MAC = "00:1B:79:F0:AA:B5"
+
+
+def is_bad_url(url: str) -> bool:
+    low = url.lower()
+    return any(part in low for part in BAD_URL_PARTS)
+
+
+def portal_urls() -> dict[int, str]:
+    """Fetch fresh direct stream URLs from the public IPTV portal (used only on fallback)."""
+    cookie = "mac=" + urllib.parse.quote(PORTAL_MAC, safe="") + "; stb_lang=ru; timezone=Europe%2FBerlin"
+    ua = ("Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) "
+          "MAG200 stbapp ver: 2 rev: 250 Safari/533.3")
+    headers = {"User-Agent": ua, "Cookie": cookie, "X-User-Agent": "Model: MAG250; Link: WiFi"}
+    try:
+        hs_url = PORTAL_BASE + "/portal.php?" + urllib.parse.urlencode(
+            {"type": "stb", "action": "handshake", "token": "", "JsHttpRequest": "1-xml"})
+        with urllib.request.urlopen(urllib.request.Request(hs_url, headers=headers), timeout=20) as r:
+            token = json.loads(r.read().decode("utf-8", "replace"))["js"]["token"]
+        data_url = PORTAL_BASE + "/portal.php?" + urllib.parse.urlencode(
+            {"type": "itv", "action": "get_all_channels", "JsHttpRequest": "1-xml"})
+        h2 = dict(headers)
+        h2["Authorization"] = "Bearer " + token
+        with urllib.request.urlopen(urllib.request.Request(data_url, headers=h2), timeout=60) as r:
+            payload = r.read(60_000_000)
+        items = json.loads(payload.decode("utf-8", "replace"))["js"]["data"]
+        out: dict[int, str] = {}
+        for c in items:
+            cmd = c.get("cmd") or ""
+            if " " in cmd and "stream=" in cmd:
+                url = cmd.split(" ", 1)[1].strip()
+                try:
+                    out[int(c["id"])] = url
+                except Exception:
+                    pass
+        log(f"[portal] refreshed {len(out)} stream URLs")
+        return out
+    except Exception as exc:
+        log(f"[portal] refresh failed: {exc}")
+        return {}
+
 UA = "VLC/3.0.20 LibVLC/3.0.20"
 TIMEOUT = 10
 MAX_SOURCE_BYTES = 8_000_000
@@ -146,7 +196,11 @@ def verify_stream(url: str, opts: list[str] | None = None) -> tuple[bool, str]:
     """Check that a URL serves usable HLS/MPEG-TS media, not just HTTP 200."""
     last_detail = ""
     for attempt in (1, 2):
+        if is_bad_url(url):
+            return False, "blocked source"
         code, ctype, base, data = fetch_stream(url, opts, max_bytes=150_000)
+        if is_bad_url(base):
+            return False, "redirected to blocked page"
         if code not in (200, 206):
             last_detail = f"http={code}"
             if code in (0, 429, 500, 502, 503, 504) and attempt == 1:
@@ -162,7 +216,9 @@ def verify_stream(url: str, opts: list[str] | None = None) -> tuple[bool, str]:
 
         # Some sources point straight to a continuous MPEG-TS stream.
         if data[:1] == b"\x47" and b"#EXTM3U" not in data[:512]:
-            return (len(data) >= 188, f"direct-ts {len(data)}B")
+            if len(data) >= 564 and data[188:189] == b"\x47" and data[376:377] == b"\x47":
+                return True, f"direct-ts {len(data)}B"
+            return False, f"broken direct-ts {len(data)}B"
 
         if b"#EXTM3U" not in data[:512]:
             return False, f"not HLS ({ctype or 'no type'}, {len(data)}B)"
@@ -192,6 +248,9 @@ def verify_stream(url: str, opts: list[str] | None = None) -> tuple[bool, str]:
                 vcode, vctype, current_base, current_data = fetch_stream(
                     variant_url, opts, max_bytes=250_000
                 )
+                if is_bad_url(current_base):
+                    result = (False, "variant redirected to blocked page")
+                    break
                 if vcode not in (200, 206) or not current_data:
                     retryable = vcode == 0 or vcode >= 500 or vcode == 429
                     result = (False, f"variant http={vcode} {len(current_data)}B")
@@ -204,6 +263,16 @@ def verify_stream(url: str, opts: list[str] | None = None) -> tuple[bool, str]:
                     break
                 # Whether this is a media playlist or a nested master, parse it next.
                 continue
+
+            key_line = next((ln.strip() for ln in lines if ln.strip().startswith("#EXT-X-KEY")), "")
+            if key_line:
+                km = re.search(r'URI="([^"]+)"', key_line)
+                if km:
+                    key_url = urllib.parse.urljoin(current_base, km.group(1))
+                    kcode, _, kbase, kdata = fetch_stream(key_url, opts, max_bytes=64)
+                    if is_bad_url(kbase) or kcode not in (200, 206) or len(kdata) < 16:
+                        result = (False, f"encrypted key failed http={kcode}")
+                        break
 
             segment = None
             for line in lines:
@@ -297,7 +366,19 @@ def main() -> int:
             seen.add(key)
             cands.append(entry)
 
-        # 1. Matching entries from the previous playlist and public sources.
+        # 1. Explicit curated URLs from channels.json (checked first).
+        explicit_opts = c.get("opts", {})
+        for url in c.get("urls", []):
+            if not is_bad_url(url):
+                add_candidate(
+                    make_candidate(
+                        url,
+                        explicit_opts.get(url, []),
+                        {"tvg-id": c.get("tvg_id", ""), "tvg-logo": c.get("logo", "")},
+                    )
+                )
+
+        # 2. Matching entries from the previous playlist and public sources.
         for label, entries in source_entries:
             for e in entries:
                 if matches(e["title"], c):
@@ -307,16 +388,6 @@ def main() -> int:
             if len(cands) >= MAX_CANDIDATES:
                 break
 
-        # 2. Explicit fallback URLs from channels.json.
-        explicit_opts = c.get("opts", {})
-        for url in c.get("urls", []):
-            add_candidate(
-                make_candidate(
-                    url,
-                    explicit_opts.get(url, []),
-                    {"tvg-id": c.get("tvg_id", ""), "tvg-logo": c.get("logo", "")},
-                )
-            )
         c["_candidates"] = cands[: MAX_CANDIDATES + len(c.get("urls", []))]
 
     def check_one(c: dict) -> tuple[dict, dict | None, str]:
@@ -335,6 +406,26 @@ def main() -> int:
             return list(pool.map(check_one, items))
 
     results = run_checks(catalog)
+    failed_mdm = [c for c, chosen, _ in results if chosen is None and c.get("mdm_stream")]
+    if failed_mdm:
+        fresh = portal_urls()
+        retry_items: list[dict] = []
+        new_results = list(results)
+        for c in failed_mdm:
+            url = fresh.get(int(c["mdm_stream"]))
+            if not url or any(cand["url"] == url for cand in c["_candidates"]):
+                continue
+            c["_candidates"].append(make_candidate(url, [], {"tvg-id": c.get("tvg_id", ""), "tvg-logo": c.get("logo", "")}))
+            retry_items.append(c)
+        if retry_items:
+            retried = run_checks(retry_items)
+            for c, r in zip(retry_items, retried):
+                # replace the original failure with the new result
+                for i, oldr in enumerate(results):
+                    if oldr[0] is c:
+                        new_results[i] = r
+                        break
+            results = new_results
     used_urls: set[str] = set()
     output_entries: list[dict] = []
     missing: list[str] = []
@@ -400,6 +491,7 @@ def main() -> int:
 <h1>Познавательные каналы (Discovery-like)</h1>
 <p>Автообновляемый плейлист: <a href="Poznavatelnye-Discovery.m3u">Poznavatelnye-Discovery.m3u</a></p>
 <p>Ссылка для IPTV-плеера: <code><script>document.write(location.href.replace(/index\\.html$/, '') + 'Poznavatelnye-Discovery.m3u')</script></code></p>
+<p>Русскоязычные познавательные каналы: Discovery, Discovery Science, Investigation Discovery, DTX, TLC, National Geographic, National Geographic Wild, Viju History/Explore/Nature, Наука 2.0, 365 дней ТВ, История, RTG TV, Моя планета, Живая природа, Охотник и рыболов, Охота и рыбалка, Дикая охота/рыбалка, Глазами туриста, Большая Азия и др.</p>
 <p>Каналов в плейлисте: {len(output_entries)}. Обновлено: {stamp}.</p>
 </body></html>
 """,

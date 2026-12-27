@@ -1,72 +1,271 @@
 {
   "channels": [
     {
-      "title": "Дикий",
-      "group": "RU • Природа и животные",
-      "tvg_id": "Dikij.ru@SD",
-      "logo": "https://i.imgur.com/VDXDiPC.png",
+      "title": "Discovery Channel HD",
+      "group": "RU • Discovery и TLC",
+      "tvg_id": "DiscoveryChannel.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a20825e4e5434b2f.png",
       "match": [
-        "^дикий$"
+        "^discovery channel(?:\\b| hd)"
       ],
+      "mdm_stream": 1031928,
       "urls": [
-        "https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8"
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031928&extension=ts&play_token=c94sqMgvPI"
       ]
     },
     {
-      "title": "Живая планета",
-      "group": "RU • Природа и животные",
-      "tvg_id": "ZhivayaPlaneta.ru@SD",
-      "logo": "https://i.imgur.com/onNv1tM.png",
+      "title": "Discovery Science HD",
+      "group": "RU • Discovery и TLC",
+      "tvg_id": "DiscoveryScience.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_83f59b6cf212854f.png",
       "match": [
-        "^живая планета\\b"
+        "^discovery science\\b"
+      ],
+      "mdm_stream": 1031931,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031931&extension=ts&play_token=P4CKNfEyZ6"
+      ]
+    },
+    {
+      "title": "Investigation Discovery",
+      "group": "RU • Discovery и TLC",
+      "tvg_id": "InvestigationDiscovery.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_37a232d4021d178b.png",
+      "match": [
+        "^(?:investigation discovery|discovery id)\\b"
+      ],
+      "mdm_stream": 1031929,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031929&extension=ts&play_token=kEQ5Wjbhal"
+      ]
+    },
+    {
+      "title": "Discovery DTX HD",
+      "group": "RU • Discovery и TLC",
+      "tvg_id": "DiscoveryTurbo.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dfac3e0f42a7a6cb.png",
+      "match": [
+        "^(?:discovery )?dtx\\b"
+      ],
+      "mdm_stream": 1031930,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031930&extension=ts&play_token=DXma0cHYRw"
+      ]
+    },
+    {
+      "title": "TLC",
+      "group": "RU • Discovery и TLC",
+      "tvg_id": "TLC.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_269b07becd6c8665.png",
+      "match": [
+        "^tlc(?:\\b| hd)"
+      ],
+      "mdm_stream": 1031913,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031913&extension=ts&play_token=9DRu2TwmSn"
+      ]
+    },
+    {
+      "title": "National Geographic",
+      "group": "RU • National Geographic",
+      "tvg_id": "NationalGeographic.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cda63ab73e04e34a.png",
+      "match": [
+        "^national geographic(?:\\b| hd)|^nat geo$"
+      ],
+      "mdm_stream": 1031926,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031926&extension=ts&play_token=eaQNUufReK"
+      ]
+    },
+    {
+      "title": "National Geographic Wild HD",
+      "group": "RU • National Geographic",
+      "tvg_id": "NationalGeographicWild.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ba17bfd84fc33c91.png",
+      "match": [
+        "^(?:national geographic|nat geo) wild"
+      ],
+      "mdm_stream": 1031927,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031927&extension=ts&play_token=bzyuwT2pqD"
+      ]
+    },
+    {
+      "title": "Наука 2.0",
+      "group": "RU • Наука и история",
+      "tvg_id": "Nauka.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9dd15ecfe9a09e19.png",
+      "match": [
+        "^наука 2\\.?0"
+      ],
+      "mdm_stream": 1031956,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031956&extension=ts&play_token=9ohaBJF1b1",
+        "http://vod.tuva.ru/nauka2/index.m3u8"
+      ]
+    },
+    {
+      "title": "365 дней ТВ",
+      "group": "RU • Наука и история",
+      "tvg_id": "365daysTV.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1b8c0b1338cac9d2.png",
+      "match": [
+        "^365 (?:дней|days)"
+      ],
+      "mdm_stream": 1031960,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031960&extension=ts&play_token=XpaxeSJzMg"
+      ]
+    },
+    {
+      "title": "История",
+      "group": "RU • Наука и история",
+      "tvg_id": "Istoriya.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ecd56da4051d67df.png",
+      "match": [
+        "^история$|^istoria$"
+      ],
+      "mdm_stream": 1031957,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031957&extension=ts&play_token=GyamlfUVSh"
+      ]
+    },
+    {
+      "title": "Viju History",
+      "group": "RU • Наука и история",
+      "tvg_id": "ViasatHistory.ru",
+      "logo": "https://ngrch.github.io/iptv/logos/viju_history.png",
+      "match": [
+        "^(?:viju|viasat) history\\b"
+      ],
+      "mdm_stream": 1031924,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031924&extension=ts&play_token=w2IVP0WquF",
+        "https://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8"
+      ]
+    },
+    {
+      "title": "Viju Explore",
+      "group": "RU • Наука и история",
+      "tvg_id": "ViasatExplore.ru",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg",
+      "match": [
+        "^(?:viju|viasat) (?:explore|explorer)\\b"
       ],
       "urls": [
-        "https://stream8.cinerama.uz/1250/tracks-v1a1/mono.m3u8"
+        "https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8"
       ]
     },
     {
       "title": "Viju Nature",
-      "group": "RU • Природа и животные",
-      "tvg_id": "viasat-nature",
+      "group": "RU • Наука и история",
+      "tvg_id": "ViasatNature.ru",
       "logo": "https://ngrch.github.io/iptv/logos/viju_nature.png",
       "match": [
-        "^(viju|viasat) nature\\b"
+        "^(?:viju|viasat) nature\\b"
       ],
+      "mdm_stream": 1031925,
       "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031925&extension=ts&play_token=EUrh7bG64W",
         "https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8"
       ]
     },
     {
-      "title": "Домашние животные",
-      "group": "RU • Природа и животные",
-      "tvg_id": "DomashnieZhivotnye.ru@SD",
-      "logo": "https://i.imgur.com/ISJzQGP.png",
+      "title": "RTG TV",
+      "group": "RU • Наука и история",
+      "tvg_id": "RTGTV.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_68f18433cc58bf8a.png",
       "match": [
-        "^домашние животные\\b"
+        "^rtg(?: tv)?\\b"
       ],
+      "mdm_stream": 1031880,
       "urls": [
-        "https://stream8.cinerama.uz/1426/tracks-v1a1/mono.m3u8"
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031880&extension=ts&play_token=1dk8tiECA2",
+        "http://178.124.153.123:44400/rtg"
       ]
     },
     {
-      "title": "Зоопарк",
-      "group": "RU • Природа и животные",
-      "tvg_id": "Zoopark.ru@SD",
-      "logo": "https://i.imgur.com/IO5jegK.png",
+      "title": "Просвещение",
+      "group": "RU • Наука и история",
+      "tvg_id": "Prosveshchenie.ru",
+      "logo": "https://ngrch.github.io/iptv/logos/prosveshchenie.png",
       "match": [
-        "^зоопарк\\b"
+        "^просвещение"
       ],
       "urls": [
-        "https://stream8.cinerama.uz/1417/tracks-v1a1/mono.m3u8"
+        "http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8"
+      ]
+    },
+    {
+      "title": "Открытый мир",
+      "group": "RU • Наука и история",
+      "tvg_id": "OtkritiyMir.ru",
+      "logo": "https://ngrch.github.io/iptv/logos/otkrytyy-mir.png",
+      "match": [
+        "^открытый мир"
+      ],
+      "urls": [
+        "https://v4.proofix.ru/0mir/index.m3u8"
+      ]
+    },
+    {
+      "title": "Нано HD",
+      "group": "RU • Наука и история",
+      "tvg_id": "Nano.ru",
+      "logo": "https://i.imgur.com/8yVZ3iJ.png",
+      "match": [
+        "^нано(?:\\s*hd)?$|^nano\\b"
+      ],
+      "urls": [
+        "http://185.23.80.23:8080/NANO_HD/index.m3u8"
+      ]
+    },
+    {
+      "title": "Живая природа",
+      "group": "RU • Природа и животные",
+      "tvg_id": "ZhivayaPriroda.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_801886952a27284f.png",
+      "match": [
+        "^живая природа"
+      ],
+      "mdm_stream": 1031944,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031944&extension=ts&play_token=0hRXfsKR9K"
+      ]
+    },
+    {
+      "title": "Моя планета",
+      "group": "RU • Природа и животные",
+      "tvg_id": "MoyaPlaneta.ru",
+      "logo": "https://i.imgur.com/Zb8cU9r.png",
+      "match": [
+        "^моя планета|^moya planeta"
+      ],
+      "urls": [
+        "http://vod.tuva.ru/myplanet/index.m3u8",
+        "http://5.188.221.43:8080/play/moya_planeta"
+      ]
+    },
+    {
+      "title": "Неизвестная Россия",
+      "group": "RU • Путешествия и культура",
+      "tvg_id": "NeizvestnayaRossiya.ru",
+      "logo": "https://ngrch.github.io/iptv/logos/neizvestnaya-rossiya.png",
+      "match": [
+        "^неизвестная россия"
+      ],
+      "urls": [
+        "http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8"
       ]
     },
     {
       "title": "Про животных",
       "group": "RU • Природа и животные",
-      "tvg_id": "",
-      "logo": "https://ngrch.github.io/iptv/logos/antenna-pro-zhivotnykh.png",
+      "tvg_id": "ProZhivotnyh.ru",
+      "logo": "https://ngrch.github.io/iptv/logos/antenna-pro-zhivotnyh.png",
       "match": [
-        "^про животных\\b"
+        "^про животных"
       ],
       "urls": [
         "https://live.antenna-tv.com/pro-zhivotnyh/index.m3u8"
@@ -75,88 +274,22 @@
     {
       "title": "КАДР Природа",
       "group": "RU • Природа и животные",
-      "tvg_id": "",
+      "tvg_id": "KadrPriroda.ru",
       "logo": "https://ngrch.github.io/iptv/logos/antenna-kadr-priroda.png",
       "match": [
-        "^кадр природа\\b"
+        "^кадр природа"
       ],
       "urls": [
         "https://live.antenna-tv.com/kadr-priroda/index.m3u8"
       ]
     },
     {
-      "title": "Охота и рыбалка",
-      "group": "RU • Природа и животные",
-      "tvg_id": "Okhotairybalka.ru@SD",
-      "logo": "https://i.imgur.com/nZwBaeW.png",
-      "match": [
-        "^охота и рыбалка\\b"
-      ],
-      "urls": [
-        "http://185.121.1.163:8083/OhotaRybalka/index.m3u8"
-      ]
-    },
-    {
-      "title": "555 Hunt Fishing TV",
-      "group": "RU • Природа и животные",
-      "tvg_id": "",
-      "logo": "https://ngrch.github.io/iptv/logos/555-hunt-fishing-tv.png",
-      "match": [
-        "555.*hunt",
-        "hunt fishing"
-      ],
-      "urls": [
-        "http://193.169.178.29:8081/podsekaiTV/chanelHD/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "Viju History",
-      "group": "RU • Наука и история",
-      "tvg_id": "viasat-history",
-      "logo": "https://ngrch.github.io/iptv/logos/viju_history.png",
-      "match": [
-        "^(viju|viasat) history\\b"
-      ],
-      "urls": [
-        "http://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8"
-      ]
-    },
-    {
-      "title": "RTД (RT Documentary)",
-      "group": "RU • Наука и история",
-      "tvg_id": "RTDocumentary.ru@Russian",
-      "logo": "https://i.imgur.com/aeu5zIC.png",
-      "match": [
-        "^(ртд|rtд)\\b",
-        "rt documentary",
-        "rt-doc",
-        "^rtd\\b",
-        "rtdru"
-      ],
-      "urls": [
-        "https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "Nano HD",
-      "group": "RU • Наука и история",
-      "tvg_id": "Nano.ru@HD",
-      "logo": "https://i.imgur.com/dYj3XDa.png",
-      "match": [
-        "^nano(\\b| hd$)",
-        "^нано"
-      ],
-      "urls": [
-        "http://185.23.80.23:8080/NANO_HD/index.m3u8"
-      ]
-    },
-    {
       "title": "КАДР Наука",
-      "group": "RU • Наука и история",
-      "tvg_id": "",
+      "group": "RU • Природа и животные",
+      "tvg_id": "KadrNauka.ru",
       "logo": "https://ngrch.github.io/iptv/logos/antenna-kadr-nauka.png",
       "match": [
-        "^кадр наука\\b"
+        "^кадр наука"
       ],
       "urls": [
         "https://live.antenna-tv.com/kadr-nauka/index.m3u8"
@@ -164,953 +297,106 @@
     },
     {
       "title": "КАДР История",
-      "group": "RU • Наука и история",
-      "tvg_id": "",
+      "group": "RU • Природа и животные",
+      "tvg_id": "KadrIstoriya.ru",
       "logo": "https://ngrch.github.io/iptv/logos/antenna-kadr-istoriya.png",
       "match": [
-        "^кадр история\\b"
+        "^кадр история"
       ],
       "urls": [
         "https://live.antenna-tv.com/kadr-istoriya/index.m3u8"
       ]
     },
     {
-      "title": "История",
-      "group": "RU • Наука и история",
-      "tvg_id": "ANTENNAHistoryMovies.ru@HD",
-      "logo": "https://ngrch.github.io/iptv/logos/antenna-istoriya.png",
+      "title": "Охотник и рыболов",
+      "group": "RU • Природа и животные",
+      "tvg_id": "OhotnikIRybolov.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_656ff31c6f127b29.png",
       "match": [
-        "^история$"
+        "^охотник и рыболов"
       ],
+      "mdm_stream": 1031952,
       "urls": [
-        "https://live.antenna-tv.com/istoriya/index.m3u8"
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031952&extension=ts&play_token=cR3mxCND6w"
       ]
     },
     {
-      "title": "Неизвестная Россия",
-      "group": "RU • Наука и история",
-      "tvg_id": "UnknownRussia.ru@HD",
-      "logo": "https://ngrch.github.io/iptv/logos/neizvestnaya-rossiya.png",
+      "title": "Охота и рыбалка",
+      "group": "RU • Природа и животные",
+      "tvg_id": "OhotaIRybalka.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0ce3eb48c5e794d8.png",
       "match": [
-        "неизвестная россия",
-        "unknown russia"
+        "^охота и рыбалка"
       ],
+      "mdm_stream": 1031951,
       "urls": [
-        "http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8"
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031951&extension=ts&play_token=pipewGPQjc",
+        "http://185.121.1.163:8083/OhotaRybalka/index.m3u8"
       ]
     },
     {
-      "title": "Просвещение",
-      "group": "RU • Наука и история",
-      "tvg_id": "",
-      "logo": "https://ngrch.github.io/iptv/logos/prosveshchenie.png",
+      "title": "Дикая охота HD",
+      "group": "RU • Природа и животные",
+      "tvg_id": "DikayaOhota.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d624559bb4dfe75a.png",
       "match": [
-        "^просвещение\\b"
+        "^дикая охота"
       ],
+      "mdm_stream": 1031953,
       "urls": [
-        "https://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8"
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031953&extension=ts&play_token=Tvay3vG7pE"
       ]
     },
     {
-      "title": "Открытый мир",
-      "group": "RU • Наука и история",
-      "tvg_id": "OtkritiymirZdorove.ru@SD",
-      "logo": "https://ngrch.github.io/iptv/logos/otkrytyy-mir.png",
+      "title": "Дикая рыбалка HD",
+      "group": "RU • Природа и животные",
+      "tvg_id": "DikayaRybalka.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_aa6bccdbb169851e.png",
       "match": [
-        "^открытый мир\\b"
+        "^дикая рыбалка"
       ],
+      "mdm_stream": 1031954,
       "urls": [
-        "https://v4.proofix.ru/0mir/index.m3u8"
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031954&extension=ts&play_token=N4RYkv3nCR"
+      ]
+    },
+    {
+      "title": "Глазами туриста",
+      "group": "RU • Путешествия и культура",
+      "tvg_id": "GlazamiTurista.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_06267543701f69ab.png",
+      "match": [
+        "^глазами туриста"
+      ],
+      "mdm_stream": 1031959,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031959&extension=ts&play_token=ihHQk3CDGt"
       ]
     },
     {
       "title": "Большая Азия",
-      "group": "RU • Наука и история",
-      "tvg_id": "BigAsia.ru@SD",
+      "group": "RU • Путешествия и культура",
+      "tvg_id": "BigAsia.ru",
       "logo": "https://ngrch.github.io/iptv/logos/bolshaya-aziya.png",
       "match": [
-        "^большая азия\\b"
+        "^большая азия"
       ],
       "urls": [
+        "https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/tracks-v1a1/mono.m3u8",
         "http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8"
       ]
     },
     {
-      "title": "Наша тема",
-      "group": "RU • Путешествия, культура и техника",
-      "tvg_id": "NashaTema.ru@SD",
-      "logo": "https://i.imgur.com/67ZVDKW.png",
+      "title": "ТНВ Планета",
+      "group": "RU • Путешествия и культура",
+      "tvg_id": "TNVPlaneta.ru",
+      "logo": "https://i.imgur.com/6x0yW6u.png",
       "match": [
-        "^наша тема\\b"
+        "^тнв планета|^tnv planeta"
       ],
       "urls": [
-        "https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8"
+        "https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8"
       ]
-    },
-    {
-      "title": "The Explorers (RU)",
-      "group": "RU • Путешествия, культура и техника",
-      "tvg_id": "TheExplorers.ru@SD",
-      "logo": "https://www.oreol.tv/img/news/Logo_The_Explorers_Bleu.png",
-      "match": [
-        "^the explorers\\b"
-      ],
-      "urls": [
-        "https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8"
-      ]
-    },
-    {
-      "title": "Министерство идей",
-      "group": "RU • Путешествия, культура и техника",
-      "tvg_id": "Ministerstvoidey.ru@SD",
-      "logo": "https://minidey.ru/media/images/minidey_banner.png",
-      "match": [
-        "министерство идей\\b"
-      ],
-      "urls": [
-        "https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "ART",
-      "group": "RU • Путешествия, культура и техника",
-      "tvg_id": "ART.ru@SD",
-      "logo": "https://optim.tildacdn.com/tild3134-3836-4338-a138-666666653363/-/format/webp/__.png.webp",
-      "match": [
-        "^art$",
-        "^art \\("
-      ],
-      "urls": [
-        "http://89.104.114.24:8080/art/index.m3u8"
-      ]
-    },
-    {
-      "title": "Москва. Доверие",
-      "group": "RU • Путешествия, культура и техника",
-      "tvg_id": "doverie",
-      "logo": "https://ngrch.github.io/iptv/logos/moskva-doverie.png",
-      "match": [
-        "москва.*доверие",
-        "doverie"
-      ],
-      "urls": [
-        "https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8"
-      ]
-    },
-    {
-      "title": "Россия К",
-      "group": "RU • Путешествия, культура и техника",
-      "tvg_id": "kultura",
-      "logo": "https://ngrch.github.io/iptv/logos/rossiya_k.png",
-      "match": [
-        "^россия к$",
-        "^russia k\\b"
-      ],
-      "urls": [
-        "https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8"
-      ]
-    },
-    {
-      "title": "Авто 24",
-      "group": "RU • Путешествия, культура и техника",
-      "tvg_id": "",
-      "logo": "https://ngrch.github.io/iptv/logos/avto-24.png",
-      "match": [
-        "^авто ?24\\b",
-        "^avto ?24\\b"
-      ],
-      "urls": [
-        "https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8"
-      ]
-    },
-    {
-      "title": "Драйв",
-      "group": "RU • Путешествия, культура и техника",
-      "tvg_id": "Drive.ru@SD",
-      "logo": "https://i.imgur.com/FnuwfSC.png",
-      "match": [
-        "^драйв$"
-      ],
-      "urls": [
-        "https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    {
-      "title": "Арсенал",
-      "group": "RU • Путешествия, культура и техника",
-      "tvg_id": "Arsenal.ru@SD",
-      "logo": "https://i.imgur.com/DBpVeb0.png",
-      "match": [
-        "^арсенал$"
-      ],
-      "urls": [
-        "https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    {
-      "title": "Здоровое ТВ",
-      "group": "RU • Путешествия, культура и техника",
-      "tvg_id": "ZdorovoeTV.ru@SD",
-      "logo": "https://i.imgur.com/jedtE5l.png",
-      "match": [
-        "^здоровое тв\\b"
-      ],
-      "urls": [
-        "https://stream8.cinerama.uz/1428/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    {
-      "title": "Загородная жизнь",
-      "group": "RU • Путешествия, культура и техника",
-      "tvg_id": "ZagorodnayaZhizn.ru@SD",
-      "logo": "https://ngrch.github.io/iptv/logos/zagorodnaya-zhizn.png",
-      "match": [
-        "^загородная жизнь\\b"
-      ],
-      "urls": [
-        "http://185.57.68.33/40/index.m3u8"
-      ]
-    },
-    {
-      "title": "Discovery Science (USA)",
-      "group": "EN • Discovery & Science",
-      "tvg_id": "DiscoveryScience.us@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png",
-      "match": [
-        "^discovery science\\b"
-      ],
-      "urls": [
-        "http://23.237.104.106:8080/USA_SCIENCE/index.m3u8"
-      ]
-    },
-    {
-      "title": "Discovery Science (India)",
-      "group": "EN • Discovery & Science",
-      "tvg_id": "DiscoveryScience.in@SD",
-      "logo": "https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540",
-      "match": [
-        "^discovery science\\b"
-      ],
-      "urls": [
-        "http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8"
-      ]
-    },
-    {
-      "title": "Curiosity NOW",
-      "group": "EN • Discovery & Science",
-      "tvg_id": "CuriosityNOW.de@EN",
-      "logo": "https://i.imgur.com/gJ9eMaG.png",
-      "match": [
-        "curiosity now\\b"
-      ],
-      "urls": [
-        "https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "Curiosity Channel",
-      "group": "EN • Discovery & Science",
-      "tvg_id": "CuriosityChannel.de@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Curiosity_Channel_Logo_2023.svg/960px-Curiosity_Channel_Logo_2023.svg.png",
-      "match": [
-        "^curiosity channel\\b"
-      ],
-      "urls": [
-        "https://jmp2.uk/plu-6576c20fb3801200084786c9.m3u8"
-      ]
-    },
-    {
-      "title": "Wonder",
-      "group": "EN • Discovery & Science",
-      "tvg_id": "Wonder.uk@SD",
-      "logo": "https://i.imgur.com/LquGNbh.png",
-      "match": [
-        "^wonder$",
-        "^wonder \\("
-      ],
-      "urls": [
-        "https://lds-wonder-rakuten.amagi.tv/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "InWonder",
-      "group": "EN • Discovery & Science",
-      "tvg_id": "InWonder.nl@SD",
-      "logo": "https://cdn.uc.assets.prezly.com/f12e798d-6da4-46e1-8ec5-e391d6762659/InWonder_portrait-purple.png",
-      "match": [
-        "inwonder\\b"
-      ],
-      "urls": [
-        "https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/playlist/amg00861-terninternation-inwonder-samsungau/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "Get.factual",
-      "group": "EN • Discovery & Science",
-      "tvg_id": "Getfactual.us@UK",
-      "logo": "https://i.imgur.com/4oVcjLd.png",
-      "match": [
-        "get\\.?factual"
-      ],
-      "urls": [
-        "https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8"
-      ]
-    },
-    {
-      "title": "Terra Mater WILD",
-      "group": "EN • Discovery & Science",
-      "tvg_id": "TerraMaterWILD.de@German",
-      "logo": "https://i.imgur.com/EbMK3Ph.png",
-      "match": [
-        "terra mater\\b"
-      ],
-      "urls": [
-        "https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "Smithsonian Channel (Pluto)",
-      "group": "EN • Discovery & Science",
-      "tvg_id": "SmithsonianChannelPlutoTV.us@BR",
-      "logo": "https://images.pluto.tv/channels/6298bd10d88ef000073f16b7/colorLogoPNG.png",
-      "match": [
-        "smithsonian\\b"
-      ],
-      "urls": [
-        "https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8"
-      ]
-    },
-    {
-      "title": "VICE TV",
-      "group": "EN • Discovery & Science",
-      "tvg_id": "VICETV.us@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Vice_TV_logo.svg/960px-Vice_TV_logo.svg.png",
-      "match": [
-        "^vice( tv)?\\b"
-      ],
-      "urls": [
-        "http://23.237.104.106:8080/USA_VICETV/index.m3u8"
-      ]
-    },
-    {
-      "title": "Animal Planet (USA)",
-      "group": "EN • Nature & Animals",
-      "tvg_id": "AnimalPlanet.us@East",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-      "match": [
-        "^animal planet\\b"
-      ],
-      "urls": [
-        "http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8"
-      ]
-    },
-    {
-      "title": "Animal Planet (UK)",
-      "group": "EN • Nature & Animals",
-      "tvg_id": "AnimalPlanet.uk@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-      "match": [
-        "^animal planet\\b"
-      ],
-      "urls": [
-        "http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8"
-      ]
-    },
-    {
-      "title": "National Geographic Wild (USA)",
-      "group": "EN • Nature & Animals",
-      "tvg_id": "NationalGeographicWild.us@East",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
-      "match": [
-        "nat(?:ional)? ?geo(?:graphic)? wild\\b"
-      ],
-      "urls": [
-        "http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8"
-      ]
-    },
-    {
-      "title": "BBC Earth (USA)",
-      "group": "EN • Nature & Animals",
-      "tvg_id": "BBCEarth.uk@US",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
-      "match": [
-        "bbc earth\\b"
-      ],
-      "urls": [
-        "https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "Love Nature HD",
-      "group": "EN • Nature & Animals",
-      "tvg_id": "LoveNature.ca@HD",
-      "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
-      "match": [
-        "^love nature\\b"
-      ],
-      "urls": [
-        "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8"
-      ]
-    },
-    {
-      "title": "INWILD",
-      "group": "EN • Nature & Animals",
-      "tvg_id": "INWILD.nl@SD",
-      "logo": "https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png",
-      "match": [
-        "^inwild\\b"
-      ],
-      "urls": [
-        "https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "Love The Planet",
-      "group": "EN • Nature & Animals",
-      "tvg_id": "LoveThePlanet.es@EN",
-      "logo": "https://i.imgur.com/RBcD49X.png",
-      "match": [
-        "love the planet\\b"
-      ],
-      "urls": [
-        "https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "WaterBear",
-      "group": "EN • Nature & Animals",
-      "tvg_id": "WaterBear.ch@SD",
-      "logo": "https://framerusercontent.com/images/41VQQ7F0fYlp1MX1N4Ixog5QnPI.png",
-      "match": [
-        "waterbear\\b"
-      ],
-      "urls": [
-        "https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "WildEarth",
-      "group": "EN • Nature & Animals",
-      "tvg_id": "WildEarth.za@SD",
-      "logo": "https://i.imgur.com/Vhv5gjN.png",
-      "match": [
-        "wildearth\\b"
-      ],
-      "urls": [
-        "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8"
-      ]
-    },
-    {
-      "title": "NatureTime AU",
-      "group": "EN • Nature & Animals",
-      "tvg_id": "NatureTime.ca@AU",
-      "logo": "https://i.imgur.com/72JmyjM.png",
-      "match": [
-        "naturetime\\b"
-      ],
-      "urls": [
-        "https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "National Geographic (EN)",
-      "group": "EN • Nature & Animals",
-      "tvg_id": "NationalGeographic.ro@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
-      "match": [
-        "^nat(?:ional)? ?geo(?:graphic)?(?!\\s+wild)\\b"
-      ],
-      "urls": [
-        "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8"
-      ]
-    },
-    {
-      "title": "Pluto TV Animals",
-      "group": "EN • Nature & Animals",
-      "tvg_id": "PlutoTVAnimals.de@DACH",
-      "logo": "https://images.pluto.tv/channels/5d767ae7b456c8cf265ce922/colorLogoPNG.png",
-      "match": [
-        "pluto tv animals\\b"
-      ],
-      "urls": [
-        "https://jmp2.uk/plu-5d767ae7b456c8cf265ce922.m3u8"
-      ]
-    },
-    {
-      "title": "History Hit",
-      "group": "EN • History, Crime & Documentary",
-      "tvg_id": "HistoryHit.uk@SD",
-      "logo": "https://i.imgur.com/ulHoqlP.png",
-      "match": [
-        "history hit\\b"
-      ],
-      "urls": [
-        "https://lds-timeline-rakuten.amagi.tv/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "Investigation Discovery Europe",
-      "group": "EN • History, Crime & Documentary",
-      "tvg_id": "InvestigationDiscoveryEurope.us@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
-      "match": [
-        "^investigation discovery\\b"
-      ],
-      "urls": [
-        "http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8"
-      ]
-    },
-    {
-      "title": "Crime + Investigation",
-      "group": "EN • History, Crime & Documentary",
-      "tvg_id": "CrimePlusInvestigation.ro@SD",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/3/37/C%26I_logo.svg/revision/latest?cb=20190613183256",
-      "match": [
-        "crime\\s*\\+\\s*investigation",
-        "crime\\+investigation"
-      ],
-      "urls": [
-        "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4n2srnd.m3u8"
-      ]
-    },
-    {
-      "title": "Oxygen True Crime",
-      "group": "EN • History, Crime & Documentary",
-      "tvg_id": "OxygenTrueCrime.us@East",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Oxygen_TV_%282017_Logo%29.svg/960px-Oxygen_TV_%282017_Logo%29.svg.png",
-      "match": [
-        "oxygen.*crime",
-        "^oxygen\\b"
-      ],
-      "urls": [
-        "http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8"
-      ]
-    },
-    {
-      "title": "Military History",
-      "group": "EN • History, Crime & Documentary",
-      "tvg_id": "MilitaryHistory.us@SD",
-      "logo": "https://i.imgur.com/S1SnpoA.png",
-      "match": [
-        "military history\\b"
-      ],
-      "urls": [
-        "https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/militaryhistory_live_nr/ab44a8245afe413db1169317ee5cda08/index.m3u8?type=ae2"
-      ],
-      "opts": {
-        "https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/militaryhistory_live_nr/ab44a8245afe413db1169317ee5cda08/index.m3u8?type=ae2": [
-          "http-referrer=https://bhoomtv.org/",
-          "http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
-        ]
-      }
-    },
-    {
-      "title": "Crime 360",
-      "group": "EN • History, Crime & Documentary",
-      "tvg_id": "Crime360.us@SD",
-      "logo": "https://i.imgur.com/IjtaG1m.png",
-      "match": [
-        "crime 360\\b"
-      ],
-      "urls": [
-        "https://f82e592c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQ3JpbWUzNjBfSExT/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "American Heroes Channel",
-      "group": "EN • History, Crime & Documentary",
-      "tvg_id": "AmericanHeroesChannel.us@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png",
-      "match": [
-        "american heroes\\b"
-      ],
-      "urls": [
-        "http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8"
-      ]
-    },
-    {
-      "title": "Documentary+",
-      "group": "EN • History, Crime & Documentary",
-      "tvg_id": "DocumentaryPlus.us@US",
-      "logo": "https://i.imgur.com/x57klfS.png",
-      "match": [
-        "documentary\\+"
-      ],
-      "urls": [
-        "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "DocuBay TV",
-      "group": "EN • History, Crime & Documentary",
-      "tvg_id": "DocuBayTV.in@SD",
-      "logo": "https://i.imgur.com/OGyeLLR.png",
-      "match": [
-        "docubay\\b"
-      ],
-      "urls": [
-        "https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "DocuBox",
-      "group": "EN • History, Crime & Documentary",
-      "tvg_id": "DocuBox.nl@SD",
-      "logo": "https://i.imgur.com/pX4U9OG.png",
-      "match": [
-        "docubox\\b"
-      ],
-      "urls": [
-        "https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "Autentic History",
-      "group": "EN • History, Crime & Documentary",
-      "tvg_id": "AutenticHistory.de@SD",
-      "logo": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png",
-      "match": [
-        "autentic history\\b"
-      ],
-      "urls": [
-        "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "Adventure Earth",
-      "group": "EN • History, Crime & Documentary",
-      "tvg_id": "AdventureEarth.de@SD",
-      "logo": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png",
-      "match": [
-        "adventure earth\\b"
-      ],
-      "urls": [
-        "https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "CGTN Documentary",
-      "group": "EN • History, Crime & Documentary",
-      "tvg_id": "CGTNDocumentary.cn@SD",
-      "logo": "https://i.imgur.com/JHv0WxM.png",
-      "match": [
-        "cgtn documentary\\b"
-      ],
-      "urls": [
-        "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8"
-      ]
-    },
-    {
-      "title": "H2 (History 2)",
-      "group": "EN • History, Crime & Documentary",
-      "tvg_id": "H2.bg@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png",
-      "match": [
-        "^h2\\b",
-        "history 2",
-        "history2"
-      ],
-      "urls": [
-        "http://213.91.179.28:8000/play/a03r"
-      ]
-    },
-    {
-      "title": "Pluto TV Explore",
-      "group": "EN • Pluto TV",
-      "tvg_id": "PlutoTVExplore.de@DACH",
-      "logo": "https://images.pluto.tv/channels/5ad9b8551b95267e225e59c1/colorLogoPNG.png",
-      "match": [
-        "pluto tv explore\\b"
-      ],
-      "urls": [
-        "https://jmp2.uk/plu-5ad9b8551b95267e225e59c1.m3u8"
-      ]
-    },
-    {
-      "title": "Pluto TV Science",
-      "group": "EN • Pluto TV",
-      "tvg_id": "PlutoTVScience.us@US",
-      "logo": "https://i.imgur.com/uhunRoU.png",
-      "match": [
-        "pluto tv science\\b"
-      ],
-      "urls": [
-        "https://jmp2.uk/plu-563a970aa1a1f7fe7c9daad7.m3u8"
-      ]
-    },
-    {
-      "title": "Pluto TV History",
-      "group": "EN • Pluto TV",
-      "tvg_id": "PlutoTVHistory.us@US",
-      "logo": "https://i.imgur.com/XkQD5kM.png",
-      "match": [
-        "pluto tv history\\b"
-      ],
-      "urls": [
-        "https://jmp2.uk/plu-5a4d35dfa5c02e717a234f86.m3u8"
-      ]
-    },
-    {
-      "title": "Pluto TV True Crime",
-      "group": "EN • Pluto TV",
-      "tvg_id": "PlutoTVTrueCrime.us@US",
-      "logo": "https://images.pluto.tv/channels/62e9289f8d467f0007fbc701/colorLogoPNG.png",
-      "match": [
-        "pluto tv true crime\\b"
-      ],
-      "urls": [
-        "https://jmp2.uk/plu-5812be1c249444e05d09cc50.m3u8"
-      ]
-    },
-    {
-      "title": "Pluto TV Space",
-      "group": "EN • Pluto TV",
-      "tvg_id": "PlutoTVSpace.de@DACH",
-      "logo": "https://images.pluto.tv/channels/61409f8d6feb30000766b675/colorLogoPNG.png",
-      "match": [
-        "pluto tv space\\b"
-      ],
-      "urls": [
-        "https://jmp2.uk/plu-61409f8d6feb30000766b675.m3u8"
-      ]
-    },
-    {
-      "title": "Pluto TV Mystery",
-      "group": "EN • Pluto TV",
-      "tvg_id": "PlutoTVMystery.de@DACH",
-      "logo": "https://images.pluto.tv/channels/617aad99b68ef100072608cd/colorLogoPNG.png",
-      "match": [
-        "pluto tv mystery\\b"
-      ],
-      "urls": [
-        "https://jmp2.uk/plu-617aad99b68ef100072608cd.m3u8"
-      ]
-    },
-    {
-      "title": "Pluto TV Paranormal",
-      "group": "EN • Pluto TV",
-      "tvg_id": "PlutoTVParanormal.us@US",
-      "logo": "https://images.pluto.tv/channels/62e92a58f3e4290007290c96/colorLogoPNG.png",
-      "match": [
-        "pluto tv paranormal\\b"
-      ],
-      "urls": [
-        "https://jmp2.uk/plu-5adf96e3e738977e2c31cb04.m3u8"
-      ]
-    },
-    {
-      "title": "Discovery Channel",
-      "group": "EN • Discovery & Science",
-      "tvg_id": "",
-      "logo": "",
-      "match": [
-        "^discovery( channel)?(?!\\s+(science|turbo|world|kids|home|family))\\b"
-      ],
-      "urls": []
-    },
-    {
-      "title": "TLC",
-      "group": "EN • Travel & Lifestyle",
-      "tvg_id": "",
-      "logo": "",
-      "match": [
-        "^tlc\\b"
-      ],
-      "urls": []
-    },
-    {
-      "title": "Travel Channel",
-      "group": "EN • Travel & Lifestyle",
-      "tvg_id": "TravelChannelEMEA.uk@SD",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Travel_Channel_-_Logo.svg/3840px-Travel_Channel_-_Logo.svg.png?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-      "match": [
-        "^travel channel\\b"
-      ],
-      "urls": [
-        "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8"
-      ]
-    },
-    {
-      "title": "Science & Vie TV",
-      "group": "EN • Discovery & Science",
-      "tvg_id": "ScienceVieTV.fr@SD",
-      "logo": "https://i.imgur.com/9ELsSMI.png",
-      "match": [
-        "science.*vie"
-      ],
-      "urls": [
-        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "Da Vinci",
-      "group": "EN • Discovery & Science",
-      "tvg_id": "DaVinci.pl@SD",
-      "logo": "https://i.imgur.com/V8AUJP6.png",
-      "match": [
-        "da ?vinci\\b"
-      ],
-      "urls": [
-        "http://edge02.cdn.omxx.net/live/pl/pl/unit/da_vinci_learning/index.m3u8"
-      ]
-    },
-    {
-      "title": "History",
-      "group": "EN • History, Crime & Documentary",
-      "tvg_id": "History.bg@SD",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/9/9f/History_2021_%28Flat%29.svg/revision/latest?cb=20220530070539",
-      "match": [
-        "^history\\s*\\(",
-        "^history$"
-      ],
-      "urls": [
-        "http://213.91.179.28:8000/play/a0c1",
-        "http://91.235.165.117:8001/play/a08t/index.m3u8",
-        "https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "Love Pets",
-      "group": "EN • Nature & Animals",
-      "tvg_id": "",
-      "logo": "",
-      "match": [
-        "love pets\\b"
-      ],
-      "urls": [
-        "https://amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh/playlist.m3u8"
-      ]
-    },
-    {
-      "title": "On The Case",
-      "group": "EN • History, Crime & Documentary",
-      "tvg_id": "OnTheCase.us@UK",
-      "logo": "https://i.imgur.com/TAmVjUL.png",
-      "match": [
-        "on the case\\b"
-      ],
-      "urls": [
-        "https://jmp2.uk/plu-62cd971cec90c20007081050.m3u8"
-      ]
-    },
-    {
-      "title": "Sky Documentaries",
-      "group": "EN • History, Crime & Documentary",
-      "tvg_id": "SkyDocumentaries.it@SD",
-      "logo": "https://i.imgur.com/bCJZZo6.png",
-      "match": [
-        "sky documentaries\\b"
-      ],
-      "urls": [
-        "http://edge02.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8"
-      ]
-    },
-    {
-      "title": "Pluto TV Conspiracy",
-      "group": "EN • Pluto TV",
-      "tvg_id": "PlutoTVConspiracy.de@GB",
-      "logo": "https://images.pluto.tv/channels/5d4ae94ef1a1bbb350ca41bb/colorLogoPNG.png",
-      "match": [
-        "pluto tv conspiracy\\b"
-      ],
-      "urls": [
-        "https://jmp2.uk/plu-5d4ae94ef1a1bbb350ca41bb.m3u8"
-      ]
-    },
-    {
-      "title": "Pluto TV Alien Invasion",
-      "group": "EN • Pluto TV",
-      "tvg_id": "PlutoTVAlienInvasion.de@GB",
-      "logo": "https://images.pluto.tv/channels/6462190b7cb4b1000862dd60/colorLogoPNG.png",
-      "match": [
-        "pluto tv alien invasion\\b"
-      ],
-      "urls": [
-        "https://jmp2.uk/plu-6462190b7cb4b1000862dd60.m3u8"
-      ]
-    },
-    {
-      "title": "Pluto TV Aliens",
-      "group": "EN • Pluto TV",
-      "tvg_id": "PlutoTVAliens.us@BR",
-      "logo": "https://images.pluto.tv/channels/6806d65e84f24b70109485fa/colorLogoPNG_1746817107468.png",
-      "match": [
-        "pluto tv aliens\\b"
-      ],
-      "urls": [
-        "https://jmp2.uk/plu-6806d65e84f24b70109485fa.m3u8"
-      ]
-    },
-    {
-      "title": "Pluto TV Nature",
-      "group": "EN • Pluto TV",
-      "tvg_id": "PlutoTVNature.de@DACH",
-      "logo": "https://images.pluto.tv/channels/5be1c3f9851dd5632e2c91b2/colorLogoPNG.png",
-      "match": [
-        "pluto tv nature[^a-z]",
-        "pluto tv nature$"
-      ],
-      "urls": [
-        "https://jmp2.uk/plu-5be1c3f9851dd5632e2c91b2.m3u8"
-      ]
-    },
-    {
-      "title": "Viasat Explore",
-      "group": "EN • Discovery & Science",
-      "tvg_id": "ViasatExplore.ro@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg",
-      "match": [
-        "^(viju|viasat) explore\\b"
-      ],
-      "urls": [
-        "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vexplr/usergenrnd7ke5lgt.m3u8"
-      ]
-    },
-    {
-      "title": "Viasat History",
-      "group": "EN • History, Crime & Documentary",
-      "tvg_id": "ViasatHistory.ro@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg",
-      "match": [
-        "^(viju|viasat) history\\b"
-      ],
-      "urls": [
-        "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vhis/usergenrnd4v6g8eigt.m3u8"
-      ]
-    },
-    {
-      "title": "Viasat Nature",
-      "group": "EN • Nature & Animals",
-      "tvg_id": "ViasatNature.ro@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png",
-      "match": [
-        "^(viju|viasat) nature\\b"
-      ],
-      "urls": [
-        "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vnature/usergenrnd2g9eqk.m3u8"
-      ]
-    },
-    {
-      "title": "Pluto TV Natureza",
-      "group": "EN • Pluto TV",
-      "tvg_id": "PlutoTVNatureza.us@BR",
-      "logo": "https://images.pluto.tv/channels/5f1213ba0ecebc00070e170f/colorLogoPNG.png",
-      "match": [
-        "pluto tv natureza\\b"
-      ],
-      "urls": [
-        "https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8"
-      ]
-    },
-    {
-      "title": "Smithsonian Channel",
-      "group": "EN • Discovery & Science",
-      "tvg_id": "",
-      "logo": "",
-      "match": [
-        "smithsonian\\b"
-      ],
-      "urls": []
     }
   ]
 }

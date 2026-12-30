@@ -22,15 +22,21 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031957&ext
 #EXTINF:-1 tvg-id="ViasatHistory.ru" tvg-logo="https://ngrch.github.io/iptv/logos/viju_history.png" group-title="RU • Наука и история",Viju History
 http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031924&extension=ts&play_token=w2IVP0WquF
 #EXTINF:-1 tvg-id="ViasatExplore.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg" group-title="RU • Наука и история",Viju Explore
-https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX1ZpYXNhdEV4cGxvcmVfSExT/playlist.m3u8
+https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
 #EXTINF:-1 tvg-id="ViasatNature.ru" tvg-logo="https://ngrch.github.io/iptv/logos/viju_nature.png" group-title="RU • Наука и история",Viju Nature
 http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031925&extension=ts&play_token=EUrh7bG64W
 #EXTINF:-1 tvg-id="RTGTV.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_68f18433cc58bf8a.png" group-title="RU • Наука и история",RTG TV
 http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031880&extension=ts&play_token=1dk8tiECA2
+#EXTINF:-1 tvg-id="Prosveshchenie.ru" tvg-logo="https://ngrch.github.io/iptv/logos/prosveshchenie.png" group-title="RU • Наука и история",Просвещение
+http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
+#EXTINF:-1 tvg-id="OtkritiyMir.ru" tvg-logo="https://ngrch.github.io/iptv/logos/otkrytyy-mir.png" group-title="RU • Наука и история",Открытый мир
+https://v4.proofix.ru/0mir/index.m3u8
 #EXTINF:-1 tvg-id="Nano.ru" tvg-logo="https://i.imgur.com/8yVZ3iJ.png" group-title="RU • Наука и история",Нано HD
 http://185.23.80.23:8080/NANO_HD/index.m3u8
 #EXTINF:-1 tvg-id="ZhivayaPriroda.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_801886952a27284f.png" group-title="RU • Природа и животные",Живая природа
 http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031944&extension=ts&play_token=0hRXfsKR9K
+#EXTINF:-1 tvg-id="MoyaPlaneta.ru" tvg-logo="https://i.imgur.com/Zb8cU9r.png" group-title="RU • Природа и животные",Моя планета
+http://vod.tuva.ru/myplanet/index.m3u8
 #EXTINF:-1 tvg-id="NeizvestnayaRossiya.ru" tvg-logo="https://ngrch.github.io/iptv/logos/neizvestnaya-rossiya.png" group-title="RU • Путешествия и культура",Неизвестная Россия
 http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
 #EXTINF:-1 tvg-id="ProZhivotnyh.ru" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-pro-zhivotnyh.png" group-title="RU • Природа и животные",Про животных
@@ -53,3 +59,5 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031954&ext
 http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031959&extension=ts&play_token=ihHQk3CDGt
 #EXTINF:-1 tvg-id="BigAsia.ru" tvg-logo="https://ngrch.github.io/iptv/logos/bolshaya-aziya.png" group-title="RU • Путешествия и культура",Большая Азия
 https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="TNVPlaneta.ru" tvg-logo="https://i.imgur.com/6x0yW6u.png" group-title="RU • Путешествия и культура",ТНВ Планета
+https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8

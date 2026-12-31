@@ -29,6 +29,8 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031925&ext
 http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031880&extension=ts&play_token=1dk8tiECA2
 #EXTINF:-1 tvg-id="Prosveshchenie.ru" tvg-logo="https://ngrch.github.io/iptv/logos/prosveshchenie.png" group-title="RU • Наука и история",Просвещение
 http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
+#EXTINF:-1 tvg-id="OtkritiyMir.ru" tvg-logo="https://ngrch.github.io/iptv/logos/otkrytyy-mir.png" group-title="RU • Наука и история",Открытый мир
+https://v4.proofix.ru/0mir/index.m3u8
 #EXTINF:-1 tvg-id="Nano.ru" tvg-logo="https://i.imgur.com/8yVZ3iJ.png" group-title="RU • Наука и история",Нано HD
 http://185.23.80.23:8080/NANO_HD/index.m3u8
 #EXTINF:-1 tvg-id="ZhivayaPriroda.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_801886952a27284f.png" group-title="RU • Природа и животные",Живая природа
